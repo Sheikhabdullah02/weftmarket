@@ -1,4 +1,4 @@
-# Weftmarket
+# Weftmarket: an online clothes shop in React and MySQL
 
 A small online clothes shop called "Urban Threads". Customers browse, fill a cart and place orders, and staff manage products and orders. It is a demo: no payment is taken.
 
